@@ -1,0 +1,10 @@
+C:\Users\ismae\source\repos\UniversidadeRosaGarcia\UniversidadeRosaGarcia\bin\Debug\netcoreapp2.2\UniversidadeRosaGarcia.deps.json
+C:\Users\ismae\source\repos\UniversidadeRosaGarcia\UniversidadeRosaGarcia\bin\Debug\netcoreapp2.2\UniversidadeRosaGarcia.runtimeconfig.json
+C:\Users\ismae\source\repos\UniversidadeRosaGarcia\UniversidadeRosaGarcia\bin\Debug\netcoreapp2.2\UniversidadeRosaGarcia.runtimeconfig.dev.json
+C:\Users\ismae\source\repos\UniversidadeRosaGarcia\UniversidadeRosaGarcia\bin\Debug\netcoreapp2.2\UniversidadeRosaGarcia.dll
+C:\Users\ismae\source\repos\UniversidadeRosaGarcia\UniversidadeRosaGarcia\bin\Debug\netcoreapp2.2\UniversidadeRosaGarcia.pdb
+C:\Users\ismae\source\repos\UniversidadeRosaGarcia\UniversidadeRosaGarcia\obj\Debug\netcoreapp2.2\UniversidadeRosaGarcia.csproj.CoreCompileInputs.cache
+C:\Users\ismae\source\repos\UniversidadeRosaGarcia\UniversidadeRosaGarcia\obj\Debug\netcoreapp2.2\UniversidadeRosaGarcia.AssemblyInfoInputs.cache
+C:\Users\ismae\source\repos\UniversidadeRosaGarcia\UniversidadeRosaGarcia\obj\Debug\netcoreapp2.2\UniversidadeRosaGarcia.AssemblyInfo.cs
+C:\Users\ismae\source\repos\UniversidadeRosaGarcia\UniversidadeRosaGarcia\obj\Debug\netcoreapp2.2\UniversidadeRosaGarcia.dll
+C:\Users\ismae\source\repos\UniversidadeRosaGarcia\UniversidadeRosaGarcia\obj\Debug\netcoreapp2.2\UniversidadeRosaGarcia.pdb
